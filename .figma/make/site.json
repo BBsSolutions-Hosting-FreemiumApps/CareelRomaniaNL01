@@ -1,0 +1,10 @@
+{
+  "description": "Create fully functional and responsive web pages with customizable sections, modern design, and seamless navigation tailored for user engagement.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": true,
+    "ignoreReducedMotion": false
+  }
+}

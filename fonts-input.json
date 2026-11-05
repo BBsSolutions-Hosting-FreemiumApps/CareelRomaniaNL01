@@ -1,0 +1,9 @@
+{
+  "fonts": [
+    {"family": "DM Sans", "style": "ExtraBold", "fontId": "DMSans_opsz_wght__1", "source": "GOOGLE"},
+    {"family": "DM Sans", "style": "Medium", "fontId": "DMSans_opsz_wght__1", "source": "GOOGLE"},
+    {"family": "DM Sans", "style": "SemiBold", "fontId": "DMSans_opsz_wght__1", "source": "GOOGLE"},
+    {"family": "DM Sans", "style": "Bold", "fontId": "DMSans_opsz_wght__1", "source": "GOOGLE"},
+    {"family": "DM Sans", "style": "Regular", "fontId": "DMSans_opsz_wght__1", "source": "GOOGLE"}
+  ]
+}
